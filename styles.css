@@ -59,29 +59,7 @@ body.cart-open{overflow:hidden}
 .cart-thumb{position:relative}
 .cart-photo{width:100%;height:100%;object-fit:cover;display:block}
 .care-art svg{overflow:visible}
-@media (max-width: 768px) {
-    .hero {
-        overflow: hidden;
-    }
 
-    .hero-content {
-        position: relative;
-        z-index: 2;
-    }
-
-    .hero-art {
-        position: relative;
-        z-index: 1;
-        margin-top: 0;
-        transform: translateY(250px) scale(1.5);
-        transform-origin: center top;
-    }
-
-    .hero-plant {
-        max-width: 100%;
-        height: auto;
-    }
-}
 /* Реальные фотографии растений в каталоге и корзине */
 .product-visual { position: relative; overflow: hidden; }
 .product-visual .plant-photo {
