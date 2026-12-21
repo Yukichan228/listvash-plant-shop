@@ -73,7 +73,7 @@ body.cart-open{overflow:hidden}
         position: relative;
         z-index: 1;
         margin-top: 0;
-        transform: translateY(130px) scale(1.5);
+        transform: translateY(250px) scale(1.5);
         transform-origin: center top;
     }
 
